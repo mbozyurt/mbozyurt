@@ -10,6 +10,17 @@ Projects from the days when every line of code, every bug, and every late-night 
 
 Electromagnetic simulation and engineering software with desktop and web-based tools.
 
+**PACE Desktop** is a cross-platform engineering application for preparing, visualizing, and analyzing electromagnetic simulations, covering CAD import, geometry processing, meshing, and 3D result visualization.
+
+* **GUI:** Python, PyQt5 → PyQt6
+* **CAD and meshing:** OpenCASCADE (pythonocc-core), Gmsh
+* **3D visualization and plotting:** VTK, PyQtGraph, Matplotlib
+* **Geometry and ray tracing:** trimesh, Intel Embree (embreex)
+* **Scientific computing:** NumPy, SciPy
+* **Packaging:** Conda, PyInstaller
+
+**PACE Web** brings 3D visualization to the browser with three.js.
+
 Website: [pace.tr](https://pace.tr)
 
 ### Accelerate
